@@ -1,6 +1,6 @@
 # GMT and UTC
 
-##Overview 
+## Overview 
 
 Just as the Prime Meridian (Zero Longitude) flows through Greenwich, England, United Kingdom, the time in that region has historically been used as THE starting point for other time zones. 
 
@@ -12,7 +12,7 @@ UTC stands for Universal Time, Coordinated (or Universal Coordinated Time, if yo
 
 The same time zone as GMT+0/UTC+0 is sometimes also called Zulu Time. This is based on military parlance where the letter Z is referred to as "Zulu." The Zulu people of KwaZulu-Natal actually happen to be in UTC+2.
 
-##Format
+## Format
 
 ![image](https://github.com/user-attachments/assets/33d76079-878d-4d7e-af1e-173e34a910aa)
 
