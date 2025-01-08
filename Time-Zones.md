@@ -9,3 +9,15 @@ But people who live in Ghana, the Gambia or Greenland might not like referring t
 UTC stands for Universal Time, Coordinated (or Universal Coordinated Time, if you prefer).
 
 The same time zone as GMT+0/UTC+0 is sometimes also called Zulu Time. This is based on military parlance where the letter Z is referred to as "Zulu." The Zulu people of KwaZulu-Natal actually happen to be in UTC+2.
+
+
+![image](https://github.com/user-attachments/assets/33d76079-878d-4d7e-af1e-173e34a910aa)
+
+YYYY means the 4-digit Year. 
+MM means the 2-digit Month. 
+DD means the 2-digit Day. 
+HH is for the hour, usually on a 24 hour clock. 
+MI is for the 2-digit Minutes past the hour. 
+SS.SSS stands for 2-digit Seconds and 3-digit Milliseconds. 
++/- tells you the DIRECTION of OFFSET from UTC+0
+HH:MI shows the offset hour and minute amount that the time represents from UTC. 
