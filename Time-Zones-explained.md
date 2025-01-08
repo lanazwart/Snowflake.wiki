@@ -1,4 +1,4 @@
-Data comes into many data-driven organisations from all over the world. Because of this, understanding how time zones work is a critical skill for a Data Engineer.
+## GMT and UTC
 
 Just as the Prime Meridian (Zero Longitude) flows through Greenwich, England, United Kingdom, the time in that region has historically been used as THE starting point for other time zones. 
 
