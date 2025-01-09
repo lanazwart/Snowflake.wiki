@@ -10,7 +10,9 @@ But people who live in Ghana, the Gambia or Greenland might not like referring t
 
 UTC stands for Universal Time, Coordinated (or Universal Coordinated Time, if you prefer).
 
-The same time zone as GMT+0/UTC+0 is sometimes also called Zulu Time. This is based on military parlance where the letter Z is referred to as "Zulu." The Zulu people of KwaZulu-Natal actually happen to be in UTC+2.
+The same time zone as GMT+0/UTC+0 is sometimes also called Zulu Time. This is based on military parlance where the letter Z is referred to as "Zulu." **So Z is the same as UTC**.
+
+_Note The Zulu people of KwaZulu-Natal actually happen to be in UTC+2._
 
 ## LTZ and NTZ
 LTZ stands for Local Time Zone, and NTZ stands for No Time Zone. They are both time zone types in Snowflake that store date and time values: 
