@@ -14,10 +14,11 @@ The same time zone as GMT+0/UTC+0 is sometimes also called Zulu Time. This is ba
 
 ## LTZ and NTZ
 * LTZ stands for Local Time Zone, and NTZ stands for No Time Zone. They are both time zone types in Snowflake that store date and time values: 
-** **TIMESTAMP_LTZ**
-*** Stores time in UTC (Coordinated Universal Time) and adjusts it to the local time zone of the user querying the data. This is useful when you want to display data in the user's local time zone without storing time zone information.
-** **TIMESTAMP_NTZ**
-*** Stores time as per the “wall clock” and ignores time zones in calculations. This is suitable when time zone information is irrelevant or not required.
+
+### TIMESTAMP_LTZ
+• Stores time in UTC (Coordinated Universal Time) and adjusts it to the local time zone of the user querying the data. This is useful when you want to display data in the user's local time zone without storing time zone information.
+### TIMESTAMP_NTZ
+• Stores time as per the “wall clock” and ignores time zones in calculations. This is suitable when time zone information is irrelevant or not required.
 
 
 ## Format
