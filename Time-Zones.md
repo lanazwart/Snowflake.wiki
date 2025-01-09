@@ -30,4 +30,14 @@ select current_timestamp() ;
 
 ### -7 hours 
 
-All Snowflake Trial Account use "America/Los_Angeles" as the default. This may be because Snowflake was founded in San Mateo, California, USA. 
+All Snowflake Trial Account use "America/Los_Angeles" as the default. This may be because Snowflake was founded in San Mateo, California, USA.
+
+## If no time zone available
+When no time zone is captured, it's hard to know when the events actually happened. There are many possibilities. For example, any of the below scenarios could be true:
+
+1. Datetime info was captured in the players' local time, but the time zone info was lost along the way. 
+1. Datetime info was captured in the players' local time, but the data was converted to UTC before being made available to Agnie.
+1. The game captured the datetime info in the server's default time, but the server's time zone information was lost along the way. 
+1. The game captured the datetime info in the server's default time, but the data was converted to UTC before being made available to Agnie.
+1. Some other capture and convert/loss scenario. 
+ 
