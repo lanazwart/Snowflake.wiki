@@ -24,3 +24,10 @@ MI is for the 2-digit Minutes past the hour.
 SS.SSS stands for 2-digit Seconds and 3-digit Milliseconds. 
 +/- tells you the DIRECTION of OFFSET from UTC+0
 HH:MI shows the offset hour and minute amount that the time represents from UTC. 
+
+## Get current timezone SQL command
+select current_timestamp() ;
+
+### -7 hours 
+
+All Snowflake Trial Account use "America/Los_Angeles" as the default. This may be because Snowflake was founded in San Mateo, California, USA. 
