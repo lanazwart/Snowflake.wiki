@@ -52,3 +52,7 @@ When no time zone is captured, it's hard to know when the events actually happen
 1. The game captured the datetime info in the server's default time, but the data was converted to UTC before being made available to Agnie.
 1. Some other capture and convert/loss scenario. 
  
+## Convert time zones
+Use this documentation https://docs.snowflake.com/en/sql-reference/functions/convert_timezone
+![image](https://github.com/user-attachments/assets/2b59ac8d-1fb7-42ea-8821-bd3a382992da)
+
