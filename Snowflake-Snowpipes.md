@@ -12,17 +12,19 @@ Creating an Event-Driven Pipeline in Snowflake depends on 3 types of services cr
 
 ![image](https://github.com/user-attachments/assets/3d33084c-1706-46fd-ad48-751091e0b3aa)
 
-## STORAGE
+### STORAGE
 
 AWS - S3 Buckets
 Azure - Blob Storage
 GCP - GCS Buckets
-PUBLISH & SUBSCRIBE NOTIFICATION SERVICES (Hub & Spoke)
+
+### PUBLISH & SUBSCRIBE NOTIFICATION SERVICES (Hub & Spoke)
 
 AWS - Simple Notification Services (SNS)
 Azure - Azure Web PubSub and Azure Event Hub
 GCP - Cloud Pub/Sub
-MESSAGE QUEUING  (Linear Messaging)
+
+### MESSAGE QUEUING  (Linear Messaging)
 
 AWS - Simple Queue Services (SQS)
 Azure - Azure Storage Queues and Azure Service Bus Queues
