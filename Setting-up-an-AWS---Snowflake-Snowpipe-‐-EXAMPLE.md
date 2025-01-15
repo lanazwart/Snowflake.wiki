@@ -41,5 +41,32 @@ Kishore goes back to his Snowflake account and finally runs the command to creat
 
 After the PIPE is created, Kishore runs a command to get a look at his PIPE. 
 
+![image](https://github.com/user-attachments/assets/810af475-3c92-4e5f-8f66-fae50efb540e)
+The PIPE returns an interesting Key/Value Pair. The Key is "Notification Channel Name" and for Kishore, the value ends in u8Pg. He looks in his AWS Console and notices that his topic has a new subscription and the endpoint property matches the Notification Channel Name for his Snowpipe. His Snowpipe is complete!! 
+
+Now that Kishore has set up an SNS Topic and a Bucket event notification (okay, it was really the Snowflake Ed Services team that set it up, but let's pretend), you and other workshop learners can just run the CREATE PIPE step!!
+
+![image](https://github.com/user-attachments/assets/2b0db21f-2138-4abc-bd3f-dabd5455ac91)
+
+Each of you will run the same CREATE PIPE Statement, with the same SNS Topic value, and Voila! you will have a working Snowpipe!
+
+Now create the Snowpipe with SQL
+`CREATE OR REPLACE PIPE PIPE_GET_NEW_FILES`
+`auto_ingest=true`
+`aws_sns_topic='arn:aws:sns:us-west-2:321463406630:dngw_topic'`
+`AS `
+`COPY INTO ED_PIPELINE_LOGS`
+`FROM (`
+    `SELECT `
+    `METADATA$FILENAME as log_file_name `
+  `, METADATA$FILE_ROW_NUMBER as log_file_row_id `
+  `, current_timestamp(0) as load_ltz `
+  `, get(,'datetime_iso8601')::timestamp_ntz as DATETIME_ISO8601`
+  `, get(,'user_event')::text as USER_EVENT`
+  `, get(,'user_login')::text as USER_LOGIN`
+  `, get(,'ip_address')::text as IP_ADDRESS    `
+  `FROM @AGS_GAME_AUDIENCE.RAW.UNI_KISHORE_PIPELINE`
+`)`
+`file_format = (format_name = ff_json_logs);`
 
 
